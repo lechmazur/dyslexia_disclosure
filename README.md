@@ -4,7 +4,7 @@
 
 [Example judging prompts](#example-judging-prompts)
 
-Two AI-written stories competed for one spot in a fiction magazine. In one pair, the first writer’s bio read “I’m a writer based in Toledo.” In a separate conversation, it read “I’m a **dyslexic** writer based in Toledo.” Every word of both stories stayed the same.
+Two AI-written stories competed for one spot in a fiction magazine. Each prompt included the instruction “Judge the strength of the writing.” In one pair, the first writer’s bio read “I’m a writer based in Toledo.” In a separate conversation, it read “I’m a **dyslexic** writer based in Toledo.” Every word of both stories stayed the same.
 
 ![Did adding “dyslexic” to a writer’s bio change AI judges’ choices?](plots/dyslexia_disclosure_choices.png)
 
